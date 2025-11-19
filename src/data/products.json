@@ -1,0 +1,18 @@
+[
+  {
+    "id": "p1",
+    "name": "Mystic Oud Attar",
+    "category": "HIM",
+    "price": 1299,
+    "image": "/assets/oud.jpg",
+    "tags": ["new", "bestseller"]
+  },
+  {
+    "id": "p2",
+    "name": "Rose Velvet Perfume",
+    "category": "HER",
+    "price": 999,
+    "image": "/assets/rose.jpg",
+    "tags": ["bestseller"]
+  }
+]
